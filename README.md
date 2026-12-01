@@ -23,3 +23,27 @@ I'm a BCA student interested in programming, web development, cloud computing an
 ## 🚀 My Journey
 
 **Learn → Practice → Build → Improve**
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Currently Learning
+- C Programming
+- HTML
+- CSS
+
+### Future Learning Goals
+- Python
+- Cloud Engineering
+- Artificial Intelligence & Machine Learning
+
+## 🎯 My Interests
+- Software Development
+- Web Development
+- Cloud Computing
+- AI & Machine Learning
+
+## 📈 My Developer Journey
+
+Learning something new every day and building projects step by step!
