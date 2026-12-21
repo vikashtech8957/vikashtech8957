@@ -1,68 +1,77 @@
-# Hi, I'm Vikash Srivastava! 👋
+# Hi, I'm Vikash 👋
 
-### BCA Student | Aspiring Cloud Engineer ☁️
+### Aspiring Cloud Security Engineer | BCA Student
 
-I'm a BCA student interested in programming, web development, cloud computing and emerging technologies.
+I'm a BCA student passionate about programming, cloud computing, and cybersecurity.
+
+Currently, I'm building my technical foundation step by step with the goal of becoming a **Cloud Security Engineer**.
 
 ## 👨‍💻 About Me
 
-- 🎓 Currently pursuing BCA
-- 💻 Learning C Programming
-- 🌐 Learning Web Development (HTML & CSS)
-- ☁️ Aspiring Cloud Engineer
-- 🐍 Planning to learn Python
-- 🤖 Interested in AI & Machine Learning
-
-## 🎯 My Goals
-
-- Build strong programming fundamentals
-- Develop real-world web projects
-- Become a skilled Cloud Engineer
-- Explore AI and Machine Learning
-
-## 🚀 My Journey
-
-**Learn → Practice → Build → Improve**
-
----
+- 🎓 BCA Student
+- 💻 Currently familiar with C Programming, HTML and CSS
+- 🌱 Exploring Python, Linux, Networking and Cybersecurity
+- ☁️ Interested in Cloud Computing and Cloud Security
+- 🔐 Aspiring to build secure and reliable cloud systems
+- 🚀 Focused on practical learning and real-world projects
 
 ## 🛠️ Technologies & Tools
 
-### Currently Learning
-- C Programming
+### Currently Working With
+- C
 - HTML
 - CSS
+- Git
+- GitHub
+- Visual Studio Code
 
-### Future Learning Goals
+### Planning to Learn
 - Python
-- Cloud Engineering
-- Artificial Intelligence & Machine Learning
+- Linux
+- Computer Networking
+- Cybersecurity
+- Ethical Hacking
+- AWS / Azure
+- DevOps & DevSecOps
+- Cloud Security
 
-## 🎯 My Interests
-- Software Development
-- Web Development
-- Cloud Computing
-- AI & Machine Learning
+## 🎯 My Learning Roadmap
 
-## 📈 My Developer Journey
+1. Computer Fundamentals + Python
+2. Linux
+3. Networking
+4. Cybersecurity Fundamentals
+5. Ethical Hacking
+6. Cloud Engineering (AWS/Azure)
+7. Cloud Security Engineering
+8. DevOps + DevSecOps
+9. SOC + SIEM
+10. Advanced Professional Skills
 
-Learning something new every day and building projects step by step!
+## 📂 Projects
 
+I'm currently building my programming foundation and documenting my learning journey through GitHub repositories.
+
+More practical projects will be added as I progress.
+
+## 📈 My Goals
+
+- Strengthen programming and problem-solving skills.
+- Develop strong Linux and networking fundamentals.
+- Learn cloud infrastructure and security.
+- Build practical cybersecurity and cloud projects.
+- Become a skilled Cloud Security Engineer.
+
+## 🔗 Connect With Me
+
+- GitHub: [@vikashtech8957](https://github.com/vikashtech8957)
 
 ---
 
-## 💻 Languages & Technologies
+### 💡 My Philosophy
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+**Learn consistently. Build practically. Improve continuously.**
 
-## ☁️ Future Learning Goals
+*One step at a time, one project at a time.*
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-Planned-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud_Computing-Coming_Soon-4285F4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_ML-Coming_Soon-8A2BE2?style=for-the-badge" />
-</p>
+
